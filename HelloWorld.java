@@ -1,0 +1,13 @@
+/**
+ * MY FIRST JAVA APP!!!
+ * 
+ * @author Osel Belgica, oselzavierb@gmail.com
+ * @since 8/31/2025
+ * @version v1.0
+ */
+public class HelloWorld {
+ public static void main (String[] args) {
+     System.out.println("Hello world!");
+     System.out.println("Osel Belgica");
+    }
+ }
